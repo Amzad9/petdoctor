@@ -4,7 +4,7 @@ export function Testimonials() {
   return (
     <section className="py-12 sm:py-16 px-6 sm:px-16 bg-brand-bg">
       <div className="container mx-auto">
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 md:gap-10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 md:gap-20">
           {[1, 2, 3, 4].map((i) => (
             <div key={i} className="flex flex-col items-center text-center">
               <div className="w-28 h-28 sm:w-32 sm:h-32 md:w-36 md:h-36 rounded-full border-4 border-black overflow-hidden mb-3">
